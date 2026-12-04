@@ -27,7 +27,7 @@ module github.com/go-webengine/browserproxy
 go 1.27.4
 
 require (
-	github.com/go-webengine/engine v0.49.0
+	github.com/go-webengine/engine v0.49.5
 	github.com/grpc-transports/websocket v0.4.0
 	google.golang.org/grpc v1.86.0-dev
 	google.golang.org/protobuf v1.36.12
@@ -37,7 +37,7 @@ require (
 	github.com/andybalholm/brotli v1.2.8 // indirect
 	github.com/breml/rootcerts v0.3.7 // indirect
 	github.com/coder/websocket v1.8.15 // indirect
-	github.com/dlclark/regexp2/v2 v2.11.0 // indirect
+	github.com/dlclark/regexp2/v2 v2.13.3 // indirect
 	github.com/dop251/goja v0.0.0-20261121162556-79d6ad37b976 // indirect
 	github.com/dsnet/compress v0.0.2-0.20230904184137-39efe44ab707 // indirect
 	github.com/ebitengine/purego v0.11.3 // indirect
