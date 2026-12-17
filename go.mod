@@ -24,12 +24,12 @@ module github.com/go-webengine/browserproxy
 // Previous raise, kept because the record is the point: 1.27.2 -> 1.27.3 on
 // 2026-10-31 for GO-2026-6809 (crypto/x509 Certificate.Verify), which was
 // REACHABLE from cmd/browserproxy — not merely required.
-go 1.27.4
+go 1.27.5
 
 require (
-	github.com/go-webengine/engine v0.49.5
+	github.com/go-webengine/engine v0.51.0
 	github.com/grpc-transports/websocket v0.4.0
-	google.golang.org/grpc v1.86.0-dev
+	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )
 
@@ -65,10 +65,10 @@ require (
 	github.com/srwiley/rasterx v0.0.0-20220730225603-2ab79fcdd4ef // indirect
 	github.com/tannevaled/gobig2 v0.2.0 // indirect
 	github.com/tetratelabs/wazero v1.12.0 // indirect
-	golang.org/x/crypto v0.58.0 // indirect
+	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/image v0.47.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
-	golang.org/x/sys v0.49.0 // indirect
-	golang.org/x/text v0.43.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260817212433-ac3dfec99bb1 // indirect
+	golang.org/x/net v0.65.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260921155816-b14227669459 // indirect
 )
